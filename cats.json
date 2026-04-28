@@ -1,0 +1,101 @@
+[
+  {
+    "category": "Calculators",
+    "count": 200,
+    "examples": [
+      "loan-calculator",
+      "mortgage-calculator",
+      "auto-loan-calculator",
+      "personal-loan-calculator",
+      "compound-interest-calculator"
+    ]
+  },
+  {
+    "category": "Converters",
+    "count": 150,
+    "examples": [
+      "length-converter",
+      "weight-converter",
+      "temperature-converter",
+      "area-converter",
+      "volume-converter"
+    ]
+  },
+  {
+    "category": "Text Tools",
+    "count": 140,
+    "examples": [
+      "word-counter",
+      "character-counter",
+      "sentence-counter",
+      "paragraph-counter",
+      "reading-time-calculator"
+    ]
+  },
+  {
+    "category": "Image & PDF Tools",
+    "count": 134,
+    "examples": [
+      "image-compressor",
+      "image-resizer",
+      "image-cropper",
+      "image-rotator",
+      "image-flipper"
+    ]
+  },
+  {
+    "category": "Developer & SEO Tools",
+    "count": 130,
+    "examples": [
+      "uuid-generator",
+      "uuid-validator",
+      "guid-generator",
+      "hash-generator",
+      "md5-generator"
+    ]
+  },
+  {
+    "category": "Business Tools",
+    "count": 60,
+    "examples": [
+      "invoice-generator",
+      "receipt-generator",
+      "purchase-order-generator",
+      "quotation-generator",
+      "estimate-generator"
+    ]
+  },
+  {
+    "category": "Education Tools",
+    "count": 60,
+    "examples": [
+      "gpa-calculator",
+      "grade-calculator",
+      "final-grade-calculator",
+      "average-calculator",
+      "citation-generator-apa"
+    ]
+  },
+  {
+    "category": "AI Tools",
+    "count": 40,
+    "examples": [
+      "ai-text-generator",
+      "ai-blog-post-generator",
+      "ai-article-rewriter",
+      "ai-headline-generator",
+      "ai-product-description-generator"
+    ]
+  },
+  {
+    "category": "Fun & Random Tools",
+    "count": 40,
+    "examples": [
+      "random-name-generator",
+      "random-number-generator-962",
+      "random-password-generator",
+      "random-username-generator",
+      "random-color-generator"
+    ]
+  }
+]

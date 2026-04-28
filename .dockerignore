@@ -1,0 +1,9 @@
+.git
+.github
+.next
+node_modules
+reports
+*.log
+tsconfig.tsbuildinfo
+ts_error.txt
+
